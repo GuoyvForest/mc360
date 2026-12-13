@@ -5,7 +5,8 @@
 
 不是 360° 横条，是真正 360°×180° 的等距柱状全景——上下都能看到，写好了 GPano 元数据，相册里能直接当 photo sphere 看。
 
-<img src="result-panorama.jpg" alt="成品示例">
+本软件完全由豆包制作，人类只进行了许愿和不满意重做打回操作，
+<img src="wish001.png" alt="666">
 
 ---
 
